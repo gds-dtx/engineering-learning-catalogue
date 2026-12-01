@@ -11,7 +11,7 @@ A catalogue of what engineers need to know to build and run public sector softwa
 ## How it was made
 
 - **Topics** come from analysis of public code in the [cross-government open source repository list](https://www.uk-x-gov-software-community.org.uk/xgov-opensource-repo-scraper/) (12 November 2026), the [GOV.UK developer documentation](https://docs.publishing.service.gov.uk/) and the [GDaD Capability Framework](https://understand-digital-data-roles-skills.service.gov.uk/).
-- **Learning** comes from a snapshot of learning available to public sector engineers, taken in November 2026. Items were matched to topics by keyword or by hand, so check each item before relying on it.
+- **Learning** comes from a snapshot of learning available to public sector engineers, taken in November 2026, and from government guidance. Items were matched to topics by keyword or by hand, then reviewed on 30 November 2026 so each topic links to learning or guidance specifically about it. Check each item before relying on it.
 - **Stages** are based on common phases of the [software development life cycle](https://fortranhouse.com/software-development-life-cycle-sdlc/).
 
 ## Where the learning comes from
