@@ -102,8 +102,10 @@ def check_aws(slug, overview):
                   r"has been retired|is retired)", text, re.I)
     if m:
         return m.group(1)[0].upper() + m.group(1)[1:]
-    name = " ".join(w.capitalize() for w in slug.split("-")[:-1])
-    m = re.search(re.escape(name) + r"[^()]{0,20}\(retires ([A-Z][a-z]+ \d{1,2}, \d{4})\)", overview, re.I)
+    # The full name, level included, so a note about Solutions Architect - Professional
+    # doesn't also match Solutions Architect - Associate
+    name = r"[\s\-–]+".join(re.escape(w) for w in slug.split("-"))
+    m = re.search(name + r"\s*\(retires ([A-Z][a-z]+ \d{1,2}, \d{4})\)", overview, re.I)
     return f"Retires on {m.group(1)}" if m else None
 
 
